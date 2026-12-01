@@ -4,7 +4,16 @@ Kendi Roblox oyunun için mobil uyumlu admin menüsü. Kara delik arka plan, dö
 
 > Bu bir **executor / hile scripti değildir**. Yalnızca sahibi olduğun (veya düzenleme yetkin olan) oyunda, Roblox Studio ile kurulur. Menü sadece adminlere verilir ve her istek sunucuda kontrol edilir.
 
-## Kurulum
+## Hızlı yol: Command Bar (tek dosya)
+
+1. Studio'da oyununu aç (Play'e basmadan).
+2. **View > Command Bar**'ı aç.
+3. `XAdminKur.lua` dosyasının tamamını yapıştır, **Enter**'a bas.
+4. **Game Settings > Security** altında API Services ve Mesh / Image APIs'i aç, sonra **Play**.
+
+Tekrar çalıştırırsan eski sürümün üstüne yazar. Bu yol henüz gerçek Studio'da denenmedi; Command Bar büyük yapıştırmada sorun çıkarırsa aşağıdaki dosyadan kurulumu kullan.
+
+## Kurulum (dosyadan)
 
 1. `XAdminMenu.rbxmx` dosyasını indir.
 2. Roblox Studio'da oyununu aç → Explorer'da **ServerScriptService**'e sağ tık → **Insert from File** → dosyayı seç.
